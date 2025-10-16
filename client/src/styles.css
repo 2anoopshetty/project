@@ -1,0 +1,7 @@
+:root{--bg:#0b141a;--panel:#111b21;--border:#233138;--text:#e9edef;--muted:#8696a0;--accent:#00a884}
+html,body,#root{height:100%}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans}
+input,button{padding:10px;border-radius:8px;border:1px solid var(--border);background:var(--panel);color:var(--text)}
+button{background:var(--accent);border:none;color:#062b27;cursor:pointer}
+a{color:var(--accent)}
+header{background:var(--panel)}
